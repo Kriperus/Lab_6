@@ -1,0 +1,14 @@
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\bin\Debug\net8.0\Lab_6 Task 1.exe
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\bin\Debug\net8.0\Lab_6 Task 1.deps.json
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\bin\Debug\net8.0\Lab_6 Task 1.runtimeconfig.json
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\bin\Debug\net8.0\Lab_6 Task 1.dll
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\bin\Debug\net8.0\Lab_6 Task 1.pdb
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\Lab_6 Task 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\Lab_6 Task 1.AssemblyInfoInputs.cache
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\Lab_6 Task 1.AssemblyInfo.cs
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\Lab_6 Task 1.csproj.CoreCompileInputs.cache
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\Lab_6 Task 1.dll
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\refint\Lab_6 Task 1.dll
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\Lab_6 Task 1.pdb
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\Lab_6 Task 1.genruntimeconfig.cache
+C:\Users\zombi\source\repos\Lab_6 Task 1\Lab_6 Task 1\obj\Debug\net8.0\ref\Lab_6 Task 1.dll
